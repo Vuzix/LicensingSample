@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">SubscriptionTest</string>
+    <string name="check">Check!</string>
+
+    <string name="valid">Valid</string>
+    <string name="invalid">Invalid</string>
+    <string name="license_err">Unable to validate</string>
+</resources>
